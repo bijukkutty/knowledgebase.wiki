@@ -38,4 +38,4 @@ And finally you getting the project like this
 
 ![driver app](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xfp1/v/t35.0-12/12171707_907912972636381_592484540_o.jpg?oh=555dfa203187f45381ad751971eb25e7&oe=56274057&__gda__=1445394109_a0969858ec34644a998df8a3eef398a7)
 
-                                     _**  Thank You**_
+                                          **Thank You**
